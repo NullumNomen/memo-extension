@@ -150,7 +150,7 @@ export class NoteView {
       void this.update({ mode: editing ? 'preview' : 'edit' });
     });
 
-    const closeBtn = makeButton('memo-btn', 'close', '✕', 'Close (restore it from the Memo popup)');
+    const closeBtn = makeButton('memo-btn', 'close', '✕', 'Close (restore it from the MemoDesk popup)');
     closeBtn.addEventListener('click', () => this.handlers.onClose());
 
     header.append(collapseBtn, modeBtn, closeBtn);

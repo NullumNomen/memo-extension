@@ -1,6 +1,6 @@
-# Memo
+# MemoDesk
 
-Chrome extension that puts floating Markdown sticky notes on the websites you visit.
+Chrome extension that puts sticky notes on any website and collects them in one page where you can search and edit them in Markdown.
 
 ## Development
 

@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Memo",
+  "name": "MemoDesk – Sticky Notes for Websites",
+  "short_name": "MemoDesk",
   "version": "1.0.1",
-  "description": "Floating sticky notes on every page",
+  "description": "Put sticky notes on any website, then find and edit them all in one place. Markdown, Chrome sync, no account.",
   "minimum_chrome_version": "110",
   "icons": {
     "16": "icons/icon16.png",

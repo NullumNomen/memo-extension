@@ -28,7 +28,7 @@ export function isContextValid(): boolean {
 
 /** Turns a storage failure into a message that can be shown to the user. */
 export function saveErrorMessage(error: unknown): string {
-  if (!isContextValid()) return 'Not saved: Memo was updated. Copy your text, then reload this page.';
+  if (!isContextValid()) return 'Not saved: MemoDesk was updated. Copy your text, then reload this page.';
   const raw = error instanceof Error ? error.message : String(error);
   // Chrome reports both QUOTA_BYTES_PER_ITEM and kQuotaBytesPerItem styles
   const code = raw.replaceAll('_', '').toLowerCase();
