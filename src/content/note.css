@@ -1,5 +1,8 @@
 .memo-note {
   position: fixed;
+  /* Notes are always light, also on pages in dark mode */
+  color-scheme: only light;
+  color: #1a1a1a;
   width: 240px;
   min-width: 180px;
   min-height: 120px;
@@ -34,6 +37,7 @@
 
 .memo-btn {
   background: none;
+  color: inherit;
   border: none;
   cursor: pointer;
   padding: 2px 4px;
