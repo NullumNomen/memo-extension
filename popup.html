@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memo</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-header">
+    <h1>Memo</h1>
+  </div>
+
+  <div class="color-picker">
+    <span class="picker-label">Color</span>
+    <div class="swatches">
+      <button class="swatch selected" data-color="#f6e05e" style="background:#f6e05e" aria-label="Yellow"></button>
+      <button class="swatch" data-color="#9ae6b4" style="background:#9ae6b4" aria-label="Green"></button>
+      <button class="swatch" data-color="#90cdf4" style="background:#90cdf4" aria-label="Blue"></button>
+      <button class="swatch" data-color="#fbb6ce" style="background:#fbb6ce" aria-label="Pink"></button>
+      <button class="swatch" data-color="#f9fafb" style="background:#f9fafb;border-color:#d1d5db" aria-label="White"></button>
+    </div>
+  </div>
+
+  <button id="new-note-btn">+ New Note</button>
+
+  <div class="view-tabs">
+    <button class="view-tab selected" id="tab-page">This site</button>
+    <button class="view-tab" id="tab-all">All notes</button>
+    <button class="view-tab" id="manage-btn">Manage</button>
+  </div>
+
+  <div class="note-list" id="note-list">
+    <p class="empty-state" id="empty-state">No notes yet</p>
+  </div>
+
+  <script src="src/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

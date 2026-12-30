@@ -1,0 +1,122 @@
+.memo-note {
+  position: fixed;
+  z-index: 2147483647;
+  width: 240px;
+  min-width: 180px;
+  min-height: 120px;
+  max-width: 100vw;
+  max-height: 100vh;
+  border-radius: 6px;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  resize: both;
+  overflow: hidden;
+}
+
+.memo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 6px;
+  cursor: grab;
+  user-select: none;
+  border-radius: 6px 6px 0 0;
+  background: rgba(0, 0, 0, 0.08);
+  gap: 4px;
+}
+
+.memo-header:active {
+  cursor: grabbing;
+}
+
+.memo-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px 4px;
+  font-size: 13px;
+  border-radius: 3px;
+  line-height: 1;
+  opacity: 0.6;
+}
+
+.memo-btn:hover {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.memo-btn--label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  padding: 2px 5px;
+}
+
+.memo-collapse-btn {
+  font-size: 10px;
+  margin-right: auto;
+}
+
+.memo-note--collapsed {
+  min-height: 0;
+  height: auto !important;
+  resize: none;
+}
+
+.memo-textarea {
+  flex: 1;
+  border: none;
+  background: transparent;
+  resize: none;
+  padding: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  min-height: 80px;
+  outline: none;
+  border-radius: 0 0 6px 6px;
+  color: #1a1a1a;
+}
+
+.memo-preview {
+  padding: 8px;
+  min-height: 80px;
+  color: #1a1a1a;
+  overflow-y: auto;
+  border-radius: 0 0 6px 6px;
+  word-break: break-word;
+}
+
+.memo-preview h1,
+.memo-preview h2,
+.memo-preview h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.memo-preview p {
+  margin: 0 0 6px;
+}
+
+.memo-preview ul,
+.memo-preview ol {
+  margin: 0 0 6px;
+  padding-left: 16px;
+}
+
+.memo-preview li {
+  margin-bottom: 2px;
+}
+
+.memo-preview code {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.memo-preview a {
+  color: #2563eb;
+}

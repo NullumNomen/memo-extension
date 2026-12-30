@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memo – Manage</title>
+  <link rel="stylesheet" href="manage.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="sidebar-head">
+      <input id="search" type="search" placeholder="Search notes…">
+    </div>
+    <div id="memo-list"></div>
+  </aside>
+
+  <main id="main">
+    <div class="toolbar">
+      <button id="sidebar-toggle" title="Toggle list">☰</button>
+      <a id="page-link" class="page-link" href="#"></a>
+      <div class="toolbar-actions">
+        <button id="mode-btn">Preview</button>
+        <button id="delete-btn" class="danger">Delete</button>
+      </div>
+    </div>
+    <div id="meta" class="meta"></div>
+    <div id="format-bar" class="format-bar">
+      <button data-fmt="bold" title="Bold (Ctrl/Cmd+B)"><b>B</b></button>
+      <button data-fmt="italic" title="Italic (Ctrl/Cmd+I)"><i>I</i></button>
+      <button data-fmt="strike" title="Strikethrough"><s>S</s></button>
+      <span class="sep"></span>
+      <button data-fmt="h1" title="Heading 1">H1</button>
+      <button data-fmt="h2" title="Heading 2">H2</button>
+      <button data-fmt="h3" title="Heading 3">H3</button>
+      <span class="sep"></span>
+      <button data-fmt="ul" title="Bullet list">• List</button>
+      <button data-fmt="ol" title="Numbered list">1. List</button>
+      <button data-fmt="task" title="Task list">☐ Task</button>
+      <button data-fmt="quote" title="Quote">❝</button>
+      <span class="sep"></span>
+      <button data-fmt="code" title="Inline code">&lt;/&gt;</button>
+      <button data-fmt="codeblock" title="Code block">{ }</button>
+      <button data-fmt="link" title="Link (Ctrl/Cmd+K)">Link</button>
+    </div>
+    <textarea id="editor" placeholder="Write markdown…" spellcheck="false"></textarea>
+    <div id="preview" class="preview" hidden></div>
+    <p id="empty" class="empty">Select a note on the left</p>
+  </main>
+
+  <script src="lib/marked.min.js"></script>
+  <script src="lib/purify.min.js"></script>
+  <script src="src/storage.js"></script>
+  <script src="src/markdown.js"></script>
+  <script src="src/md-format.js"></script>
+  <script src="manage.js"></script>
+</body>
+</html>
