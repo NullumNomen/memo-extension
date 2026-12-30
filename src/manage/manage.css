@@ -160,3 +160,4 @@ body.no-selection .meta { display: none; }
 .format-bar button:hover { background: #4b5563; }
 .format-bar .sep { width: 1px; height: 16px; background: #4b5563; margin: 0 4px; }
 body.no-selection .format-bar { display: none; }
+.meta.meta--error { color: #fca5a5; }

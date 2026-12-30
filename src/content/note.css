@@ -1,6 +1,5 @@
 .memo-note {
   position: fixed;
-  z-index: 2147483647;
   width: 240px;
   min-width: 180px;
   min-height: 120px;
@@ -22,6 +21,7 @@
   justify-content: space-between;
   padding: 4px 6px;
   cursor: grab;
+  touch-action: none;
   user-select: none;
   border-radius: 6px 6px 0 0;
   background: rgba(0, 0, 0, 0.08);
@@ -119,4 +119,20 @@
 
 .memo-preview a {
   color: #2563eb;
+}
+
+.memo-note--collapsed .memo-textarea,
+.memo-note--collapsed .memo-preview {
+  display: none;
+}
+
+.memo-error {
+  padding: 4px 8px;
+  background: #991b1b;
+  color: #fff;
+  font-size: 12px;
+}
+
+.memo-error[hidden] {
+  display: none;
 }

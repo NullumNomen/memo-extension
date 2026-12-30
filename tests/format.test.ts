@@ -1,13 +1,14 @@
-const { applyFormat } = require('../src/md-format');
+import { describe, expect, test } from 'vitest';
+import { applyFormat, type FormatName } from '../src/shared/format';
 
 // apply result to a string like the editor would
-function run(name, value, s, e) {
+function run(name: FormatName, value: string, s: number, e: number) {
   const r = applyFormat(name, value, s, e);
   const out = value.slice(0, r.start) + r.text + value.slice(r.end);
   return { out, sel: out.slice(r.selStart, r.selEnd) };
 }
 
-describe('md-format', () => {
+describe('applyFormat', () => {
   test('bold wraps and toggles', () => {
     expect(run('bold', 'hello world', 0, 5)).toEqual({ out: '**hello** world', sel: 'hello' });
     expect(run('bold', '**hello** world', 2, 7).out).toBe('hello world');
@@ -32,5 +33,11 @@ describe('md-format', () => {
   test('code block and link', () => {
     expect(run('codeblock', 'x', 0, 1).out).toBe('```\nx\n```');
     expect(run('link', 'site', 0, 4)).toEqual({ out: '[site](url)', sel: 'url' });
+  });
+  test('cursor at the start of a text that begins with a newline stays on line one', () => {
+    expect(run('h1', '\nb', 0, 0).out).toBe('# \nb');
+  });
+  test('formatting at the very start does not treat text from the end as a marker', () => {
+    expect(run('italic', 'ab*', 0, 2).out).toBe('*ab**');
   });
 });

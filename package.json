@@ -1,22 +1,27 @@
 {
   "name": "memo-extension",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs",
-    "lib": "lib",
-    "test": "tests"
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
   },
   "scripts": {
-    "test": "jest"
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "build": "tsc && node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "marked": "^15.0.12",
+    "tldts": "^7.6.10"
+  },
   "devDependencies": {
-    "jest": "^30.4.2",
-    "jest-environment-jsdom": "^30.4.1"
+    "@types/chrome": "^0.3.10",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   }
 }

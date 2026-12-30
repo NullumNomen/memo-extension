@@ -212,3 +212,16 @@ body {
 .note-item-body[hidden] {
   display: none;
 }
+
+.error {
+  margin: 0 14px 10px;
+  padding: 6px 9px;
+  background: #7f1d1d;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+[hidden] {
+  display: none !important;
+}
