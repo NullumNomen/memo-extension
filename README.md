@@ -2,6 +2,14 @@
 
 Chrome extension that puts sticky notes on any website and collects them in one page where you can search and edit them in Markdown.
 
+## Install
+
+1. Download `MemoDesk-v….zip` from the [latest release](https://github.com/NullumNomen/memo-extension/releases/latest) and unzip it to a folder you will keep. Chrome runs the extension from there.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Choose **Load unpacked** and select the `MemoDesk` folder.
+
+To update, replace the files in that folder and press the reload button on the MemoDesk card.
+
 ## Development
 
 Requires Node.js 24 LTS (24.15 or later).
@@ -10,6 +18,7 @@ Requires Node.js 24 LTS (24.15 or later).
 npm install
 npm test
 npm run build   # type-checks, then bundles into dist/
+npm run package # builds the zip for a release
 npm run watch   # rebuilds scripts on change
 ```
 
