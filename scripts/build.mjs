@@ -19,6 +19,7 @@ async function licenses() {
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist');
 await cp('public', 'dist', { recursive: true });
+await cp('LICENSE', 'dist/LICENSE.txt');
 for (const page of ['popup', 'manage']) {
   await cp(`src/${page}/${page}.html`, `dist/${page}.html`);
   await cp(`src/${page}/${page}.css`, `dist/${page}.css`);

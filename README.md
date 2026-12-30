@@ -35,3 +35,11 @@ To try it, open `chrome://extensions`, turn on Developer mode, choose **Load unp
 | `public/` | Manifest and icons, copied as they are |
 
 Notes are kept in `chrome.storage.sync`, which allows about 8 KB per note and 100 KB in total.
+
+## License
+
+Copyright (C) 2026 NullumNomen
+
+MemoDesk is free software: you can redistribute it and/or modify it under the terms of the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes without any warranty.
+
+Licenses of the bundled libraries (marked, DOMPurify, tldts) are in `THIRD_PARTY_LICENSES.txt` in each release.
