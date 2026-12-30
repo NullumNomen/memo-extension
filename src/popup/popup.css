@@ -225,3 +225,11 @@ body {
 [hidden] {
   display: none !important;
 }
+
+.storage-info {
+  padding: 8px 14px 10px;
+  border-top: 1px solid #374151;
+  color: #9ca3af;
+  font-size: 11px;
+  line-height: 1.4;
+}
